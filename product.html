@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="تفاصيل عباءة من متجر دار العباءة">
+  <title>تفاصيل المنتج | دار العباءة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== الهيدر وشريط التنقل ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="media/logo.png" alt="شعار متجر دار العباءة">
+        دار <span>العباءة</span>
+      </a>
+
+      <nav class="main-nav" aria-label="القائمة الرئيسية">
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="products.html">المنتجات</a></li>
+          <li><a href="product.html" class="active">تفاصيل المنتج</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-tools">
+        <button class="icon-btn" id="theme-btn" type="button">☾ داكن</button>
+        <button class="icon-btn" id="cart-btn" type="button">🛍 السلة <span class="cart-count" id="cart-count">0</span></button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="فتح القائمة">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== المحتوى ===== -->
+  <main>
+    <section class="section">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">الرئيسية</a> / <a href="products.html">المنتجات</a> / <span id="d-crumb">عباءة سوداء كلاسيكية</span></p>
+
+        <div class="details" id="product-details">
+          <div class="details-img">
+            <img id="d-image" src="media/abaya-black-classic.jpg" alt="عباءة سوداء كلاسيكية - خامة كريب ملكي">
+          </div>
+
+          <div class="details-text">
+            <span class="tag" id="d-category">كلاسيكية</span>
+            <h1 id="d-name">عباءة سوداء كلاسيكية</h1>
+            <p class="price" id="d-price">249 ر.س</p>
+            <p id="d-desc">عباءة سوداء بقصّة مستقيمة وخامة كريب ملكي لا تتجعد.</p>
+
+            <h3>مواصفات العباءة</h3>
+            <ul class="spec-list">
+              <li>الخامة: <strong id="d-fabric">كريب ملكي</strong></li>
+              <li>اللون: <em>حسب الصورة</em></li>
+              <li>تأتي مع <strong>طرحة</strong> من نفس القماش</li>
+              <li>بلد الصنع: المملكة العربية السعودية</li>
+            </ul>
+
+            <div class="option-group">
+              <label>اختاري المقاس:</label>
+              <div class="size-options">
+                <button class="size-btn" type="button">52</button>
+                <button class="size-btn" type="button">54</button>
+                <button class="size-btn" type="button">56</button>
+                <button class="size-btn" type="button">58</button>
+                <button class="size-btn" type="button">60</button>
+              </div>
+            </div>
+
+            <div class="option-group">
+              <label>الكمية:</label>
+              <div class="qty">
+                <button type="button" id="qty-minus">−</button>
+                <span id="qty-value">1</span>
+                <button type="button" id="qty-plus">+</button>
+              </div>
+            </div>
+
+            <button class="btn" id="d-add" type="button">أضيفي إلى السلة</button>
+            <button class="btn btn-outline" id="guide-btn" type="button">عرض دليل المقاسات ▼</button>
+            <p class="message" id="d-message"></p>
+
+            <div class="size-guide" id="size-guide">
+              <div class="table-wrap">
+                <table class="styled-table">
+                  <caption>دليل المقاسات حسب طول القامة</caption>
+                  <thead>
+                    <tr><th>المقاس</th><th>طول القامة (سم)</th><th>عرض الصدر (سم)</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>52</td><td>150 - 155</td><td>100</td></tr>
+                    <tr><td>54</td><td>155 - 160</td><td>105</td></tr>
+                    <tr><td>56</td><td>160 - 165</td><td>110</td></tr>
+                    <tr><td>58</td><td>165 - 170</td><td>115</td></tr>
+                    <tr><td>60</td><td>170 - 178</td><td>120</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <h2>قد يعجبكِ أيضاً</h2>
+        <p class="section-intro">عبايات أخرى من تشكيلتنا.</p>
+        <div class="products-grid" id="related-products"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== التذييل ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>دار العباءة</h4>
+        <p>متجر إلكتروني للعبايات النسائية بتصاميم كلاسيكية وعصرية وخامات مختارة بعناية.
+          <br><small>مشروع مقرر تطوير الويب CS3810 - جامعة أم القرى، الكلية الجامعية بالليث. المتجر للعرض فقط ولا يوجد دفع حقيقي.</small></p>
+      </div>
+      <div>
+        <h4>روابط سريعة</h4>
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="products.html">المنتجات</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>تابعينا</h4>
+        <ul>
+          <li><a href="https://www.instagram.com" target="_blank" rel="noopener">إنستغرام</a></li>
+          <li><a href="https://x.com" target="_blank" rel="noopener">إكس (تويتر)</a></li>
+          <li><a href="https://uqu.edu.sa" target="_blank" rel="noopener">جامعة أم القرى</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© <span id="year">2026</span> دار العباءة - جميع الحقوق محفوظة</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

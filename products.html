@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="جميع عبايات متجر دار العباءة">
+  <title>المنتجات | دار العباءة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== الهيدر وشريط التنقل ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="media/logo.png" alt="شعار متجر دار العباءة">
+        دار <span>العباءة</span>
+      </a>
+
+      <nav class="main-nav" aria-label="القائمة الرئيسية">
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="products.html" class="active">المنتجات</a></li>
+          <li><a href="product.html">تفاصيل المنتج</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-tools">
+        <button class="icon-btn" id="theme-btn" type="button">☾ داكن</button>
+        <button class="icon-btn" id="cart-btn" type="button">🛍 السلة <span class="cart-count" id="cart-count">0</span></button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="فتح القائمة">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== المحتوى ===== -->
+  <main>
+    <section class="page-title">
+      <h1>تشكيلة العبايات</h1>
+      <p>اختاري الفئة أو ابحثي باسم العباءة أو الخامة</p>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <button class="filter-btn active" data-category="all" type="button">الكل</button>
+          <button class="filter-btn" data-category="classic" type="button">كلاسيكية</button>
+          <button class="filter-btn" data-category="embroidered" type="button">مطرزة</button>
+          <button class="filter-btn" data-category="modern" type="button">عصرية</button>
+          <button class="filter-btn" data-category="colored" type="button">ملونة</button>
+          <input type="search" class="search-box" id="search-input" placeholder="ابحثي... مثل: كريب">
+        </div>
+        <p class="section-intro">عدد المنتجات المعروضة: <strong id="result-count">6</strong></p>
+
+        <div class="products-grid" id="products-grid">
+          <!-- تُعرض المنتجات هنا عبر JavaScript -->
+        </div>
+        <p class="no-results" id="no-results">لا توجد منتجات مطابقة لبحثك.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <h2>مقارنة الخامات</h2>
+        <p class="section-intro">جدول يساعدكِ على اختيار الخامة المناسبة لاستخدامك.</p>
+        <div class="table-wrap">
+          <table class="styled-table">
+            <thead>
+              <tr><th>الخامة</th><th>الوزن</th><th>مناسبة لـ</th><th>العناية</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>كريب ملكي</td><td>متوسط</td><td>الاستخدام اليومي</td><td>غسيل يدوي أو آلي هادئ</td></tr>
+              <tr><td>كريب ياباني</td><td>خفيف</td><td>الدوام والجامعة</td><td>لا يحتاج كيّاً كثيراً</td></tr>
+              <tr><td>شيفون مبطّن</td><td>خفيف جداً</td><td>المناسبات</td><td>تنظيف جاف</td></tr>
+              <tr><td>لينن</td><td>خفيف</td><td>الصيف والأجواء الحارة</td><td>غسيل بارد</td></tr>
+              <tr><td>ندى</td><td>متوسط</td><td>الاستخدام اليومي</td><td>غسيل آلي هادئ</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== التذييل ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>دار العباءة</h4>
+        <p>متجر إلكتروني للعبايات النسائية بتصاميم كلاسيكية وعصرية وخامات مختارة بعناية.
+          <br><small>مشروع مقرر تطوير الويب CS3810 - جامعة أم القرى، الكلية الجامعية بالليث. المتجر للعرض فقط ولا يوجد دفع حقيقي.</small></p>
+      </div>
+      <div>
+        <h4>روابط سريعة</h4>
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="products.html">المنتجات</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>تابعينا</h4>
+        <ul>
+          <li><a href="https://www.instagram.com" target="_blank" rel="noopener">إنستغرام</a></li>
+          <li><a href="https://x.com" target="_blank" rel="noopener">إكس (تويتر)</a></li>
+          <li><a href="https://uqu.edu.sa" target="_blank" rel="noopener">جامعة أم القرى</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© <span id="year">2026</span> دار العباءة - جميع الحقوق محفوظة</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

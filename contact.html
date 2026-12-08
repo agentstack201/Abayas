@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="تواصلي مع متجر دار العباءة">
+  <title>تواصل معنا | دار العباءة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== الهيدر وشريط التنقل ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="media/logo.png" alt="شعار متجر دار العباءة">
+        دار <span>العباءة</span>
+      </a>
+
+      <nav class="main-nav" aria-label="القائمة الرئيسية">
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="products.html">المنتجات</a></li>
+          <li><a href="product.html">تفاصيل المنتج</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="contact.html" class="active">تواصل معنا</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-tools">
+        <button class="icon-btn" id="theme-btn" type="button">☾ داكن</button>
+        <button class="icon-btn" id="cart-btn" type="button">🛍 السلة <span class="cart-count" id="cart-count">0</span></button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="فتح القائمة">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== المحتوى ===== -->
+  <main>
+    <section class="page-title">
+      <h1>تواصل معنا</h1>
+      <p>يسعدنا استقبال استفساراتك وطلباتك</p>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <form class="contact-form" id="contact-form" novalidate>
+          <h3>أرسلي لنا رسالة</h3>
+          <div class="form-row">
+            <label for="name">الاسم</label>
+            <input type="text" id="name" name="name" placeholder="اكتبي اسمك">
+            <span class="error-text"></span>
+          </div>
+          <div class="form-row">
+            <label for="email">البريد الإلكتروني</label>
+            <input type="email" id="email" name="email" placeholder="example@mail.com">
+            <span class="error-text"></span>
+          </div>
+          <div class="form-row">
+            <label for="subject">نوع الاستفسار</label>
+            <select id="subject" name="subject">
+              <option>استفسار عن منتج</option>
+              <option>طلب تفصيل خاص</option>
+              <option>استبدال أو إرجاع</option>
+              <option>أخرى</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="message">الرسالة</label>
+            <textarea id="message" name="message" rows="5" placeholder="اكتبي رسالتك هنا"></textarea>
+            <span class="error-text"></span>
+            <small>عدد الأحرف: <span id="char-count">0</span></small>
+          </div>
+          <button type="submit" class="btn">إرسال</button>
+          <div class="form-success" id="form-success"></div>
+        </form>
+
+        <div>
+          <div class="info-card">
+            <h3>معلومات التواصل</h3>
+            <ul>
+              <li>📍 الليث، منطقة مكة المكرمة</li>
+              <li>📞 0500000000</li>
+              <li>✉ <a href="mailto:info@dar-alabaya.com">info@dar-alabaya.com</a></li>
+              <li>🕘 السبت - الخميس: 4 م - 11 م</li>
+            </ul>
+          </div>
+          <div class="map-box">
+            <iframe src="https://maps.google.com/maps?q=Al%20Lith%2C%20Saudi%20Arabia&z=13&output=embed"
+              title="خريطة موقع المتجر في الليث" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <h2>الأسئلة الشائعة</h2>
+        <p class="section-intro">اضغطي على السؤال لإظهار الإجابة.</p>
+        <div class="faq-item">
+          <button class="faq-question" type="button">كم مدة التوصيل؟ <span>+</span></button>
+          <p class="faq-answer">من 2 إلى 5 أيام عمل داخل المملكة حسب المدينة.</p>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">هل يمكن استبدال العباءة؟ <span>+</span></button>
+          <p class="faq-answer">نعم، خلال 7 أيام من الاستلام بشرط أن تكون العباءة بحالتها الأصلية.</p>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">هل تتوفر مقاسات خاصة؟ <span>+</span></button>
+          <p class="faq-answer">نعم، يمكنكِ طلب تفصيل خاص عبر نموذج التواصل واختيار «طلب تفصيل خاص».</p>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">هل يوجد دفع إلكتروني؟ <span>+</span></button>
+          <p class="faq-answer">هذا المتجر نموذج تعليمي للعرض فقط، ولا يتم أي دفع حقيقي.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== التذييل ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>دار العباءة</h4>
+        <p>متجر إلكتروني للعبايات النسائية بتصاميم كلاسيكية وعصرية وخامات مختارة بعناية.
+          <br><small>مشروع مقرر تطوير الويب CS3810 - جامعة أم القرى، الكلية الجامعية بالليث. المتجر للعرض فقط ولا يوجد دفع حقيقي.</small></p>
+      </div>
+      <div>
+        <h4>روابط سريعة</h4>
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="products.html">المنتجات</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>تابعينا</h4>
+        <ul>
+          <li><a href="https://www.instagram.com" target="_blank" rel="noopener">إنستغرام</a></li>
+          <li><a href="https://x.com" target="_blank" rel="noopener">إكس (تويتر)</a></li>
+          <li><a href="https://uqu.edu.sa" target="_blank" rel="noopener">جامعة أم القرى</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© <span id="year">2026</span> دار العباءة - جميع الحقوق محفوظة</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

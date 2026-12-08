@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="متجر إلكتروني للعبايات النسائية">
+  <title>دار العباءة | متجر العبايات النسائية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== الهيدر وشريط التنقل ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="media/logo.png" alt="شعار متجر دار العباءة">
+        دار <span>العباءة</span>
+      </a>
+
+      <nav class="main-nav" aria-label="القائمة الرئيسية">
+        <ul>
+          <li><a href="index.html" class="active">الرئيسية</a></li>
+          <li><a href="products.html">المنتجات</a></li>
+          <li><a href="product.html">تفاصيل المنتج</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-tools">
+        <button class="icon-btn" id="theme-btn" type="button">☾ داكن</button>
+        <button class="icon-btn" id="cart-btn" type="button">🛍 السلة <span class="cart-count" id="cart-count">0</span></button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="فتح القائمة">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== المحتوى ===== -->
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <p id="greeting">أهلاً بكِ في دار العباءة</p>
+          <h1>أناقتكِ تبدأ من <em>عباءة</em> تشبهكِ</h1>
+          <p>تشكيلة مختارة من <strong>العبايات الكلاسيكية والمطرزة والعصرية</strong> بخامات فاخرة وأسعار <i>تناسب الجميع</i>.</p>
+          <a href="products.html" class="btn">تسوّقي الآن</a>
+          <a href="about.html" class="btn btn-outline">تعرّفي علينا</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>لماذا دار العباءة؟</h2>
+        <p class="section-intro">نهتم بكل تفصيلة من اختيار القماش حتى وصول العباءة إلى بابك.</p>
+        <ul class="features">
+          <li><span class="f-icon">✂</span><strong>خياطة متقنة</strong><span class="f-text">تفصيل دقيق وتشطيب نظيف لكل قطعة</span></li>
+          <li><span class="f-icon">🧵</span><strong>خامات فاخرة</strong><span class="f-text">كريب ملكي، شيفون، لينن، وندى</span></li>
+          <li><span class="f-icon">🚚</span><strong>توصيل سريع</strong><span class="f-text">خلال 2 إلى 5 أيام عمل داخل المملكة</span></li>
+          <li><span class="f-icon">↺</span><strong>استبدال سهل</strong><span class="f-text">إمكانية الاستبدال خلال 7 أيام</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <h2>الأكثر طلباً</h2>
+        <p class="section-intro">اخترنا لكِ أكثر العبايات مبيعاً هذا الموسم.</p>
+        <div class="products-grid" id="featured-products">
+          <!-- تُعرض المنتجات هنا عبر JavaScript -->
+        </div>
+        <p class="center"><a href="products.html" class="btn btn-outline">عرض كل المنتجات</a></p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <h2>عروض الموسم</h2>
+        <p class="section-intro">خصومات لفترة محدودة على مجموعة مختارة.</p>
+        <div class="table-wrap">
+          <table class="styled-table">
+            <caption>جدول العروض الحالية</caption>
+            <thead>
+              <tr><th>المنتج</th><th>السعر قبل</th><th>السعر بعد</th><th>نسبة الخصم</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>عباءة سوداء كلاسيكية</td><td>299 ر.س</td><td>249 ر.س</td><td>17%</td></tr>
+              <tr><td>عباءة كيمونو</td><td>340 ر.س</td><td>299 ر.س</td><td>12%</td></tr>
+              <tr><td>عباءة عملية للدوام</td><td>260 ر.س</td><td>229 ر.س</td><td>12%</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== التذييل ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>دار العباءة</h4>
+        <p>متجر إلكتروني للعبايات النسائية بتصاميم كلاسيكية وعصرية وخامات مختارة بعناية.
+          <br><small>مشروع مقرر تطوير الويب CS3810 - جامعة أم القرى، الكلية الجامعية بالليث. المتجر للعرض فقط ولا يوجد دفع حقيقي.</small></p>
+      </div>
+      <div>
+        <h4>روابط سريعة</h4>
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="products.html">المنتجات</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>تابعينا</h4>
+        <ul>
+          <li><a href="https://www.instagram.com" target="_blank" rel="noopener">إنستغرام</a></li>
+          <li><a href="https://x.com" target="_blank" rel="noopener">إكس (تويتر)</a></li>
+          <li><a href="https://uqu.edu.sa" target="_blank" rel="noopener">جامعة أم القرى</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© <span id="year">2026</span> دار العباءة - جميع الحقوق محفوظة</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

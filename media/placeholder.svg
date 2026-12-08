@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800">
+  <rect width="600" height="800" fill="#e9e1d4"/>
+  <path d="M300 170 L250 210 L215 640 L385 640 L350 210 Z" fill="#1c1a19" opacity="0.85"/>
+  <path d="M300 170 L300 640" stroke="#b8945a" stroke-width="4"/>
+  <circle cx="300" cy="150" r="32" fill="#1c1a19" opacity="0.85"/>
+  <text x="300" y="715" font-family="Tahoma, Arial" font-size="30" fill="#94733f" text-anchor="middle">دار العباءة</text>
+</svg>
